@@ -9,4 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-You can access my most recent CV at this [link](https://drive.google.com/file/d/1BvIIVUqkSIu8qDMFO5Iu-B80LpiHKTpy/view?usp=sharing).
+You can download my most recent CV [here (PDF)]({{ base_path }}/files/SavvasMarcou_CV.pdf).
+
+*Last updated: December 2026.*

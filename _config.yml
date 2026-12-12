@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Savvas Marcou"
 title_separator          : "-"
 name                     : &name "Savvas Marcou"
-description              : &description "Berkeley SeismoLab PhD Student"
+description              : &description "PhD Candidate in Seismology, Berkeley Seismological Laboratory"
 url                      : https://seismo-savi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "seismo-savi/seismo-savi.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "savvas-profile.png"
   name             : "Savvas Marcou"
   pronouns         : "he/his" # example: "she/her"  
-  bio              : "PhD Student in Seismology at the UC Berkeley Seismology Lab"
+  bio              : "PhD Candidate in Seismology, Berkeley Seismological Laboratory, UC Berkeley"
   location         : "Berkeley, CA, USA"
   employer         : "University of California, Berkeley"
   uri              : # URL
@@ -207,9 +207,9 @@ collections:
   research:
     output: true
     permalink: /:collection/:path/
-  # talks:
-  #   output: true
-  #   permalink: /:collection/:path/
+  talks:
+    output: true
+    permalink: /:collection/:path/
 
 
 # Defaults
@@ -260,13 +260,13 @@ defaults:
       share: true
       comment: true
   # _talks
-  # - scope:
-  #     path: ""
-  #     type: talks
-  #   values:
-  #     layout: talk
-  #     author_profile: true
-  #     share: true
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+      author_profile: true
+      share: true
 
 
 # Sass/SCSS
